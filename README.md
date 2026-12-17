@@ -8,7 +8,7 @@ I'm also a homelab enthusiast. I really love the idea of self-hosting, and I car
 
 I've been writing JavaScript for 9+ years and never really stopped, but here's what I reach for the most these days:
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/skills-narrow.svg"><img src="assets/skills.svg" width="100%" alt="Skills, as logos in points. Languages: TypeScript, JavaScript, Go, Rust, Python, Java, C#. Backend and frontend: Node.js, Bun, Hono, Express, NestJS, Fiber, Axum, React, Next.js, Astro. Data: PostgreSQL, MongoDB, Redis, Dragonfly, SQLite, DuckDB, RabbitMQ, Kafka, ClickHouse, InfluxDB, TimescaleDB. Infrastructure: Linux, Docker, Traefik, NixOS, Ansible, OpenTofu, OpenTelemetry, Grafana, Sentry, Cloudflare, Tailscale, AWS, GitHub Actions, Renovate."></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/skills-narrow.svg"><img src="assets/skills.svg" width="100%" alt="Skills, as logos in points. Languages: TypeScript, JavaScript, Go, Rust, Python, Java, Kotlin, C#. Backend and frontend: Node.js, Bun, Hono, Express, NestJS, Fiber, Axum, React, Expo, Next.js, Astro. Data: PostgreSQL, MongoDB, Redis, Dragonfly, SQLite, DuckDB, RabbitMQ, Kafka, ClickHouse, InfluxDB, TimescaleDB. Infrastructure: Linux, Docker, Traefik, NixOS, Ansible, OpenTofu, OpenTelemetry, Grafana, Sentry, Cloudflare, Tailscale, AWS, GitHub Actions, Renovate."></picture></p>
 
 Want to know more about me? Check out my [website](https://burakbey.dev/?utm_source=github-profile) or `curl burakbey.dev`.
 
